@@ -1,0 +1,52 @@
+{
+  "id": "metallic",
+  "name": "Ghosty Proxy",
+  "short_name": "Ghosty",
+  "description": "Built for speed and customization.",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "landscape",
+  "background_color": "#0c1618",
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "icons": [
+    {
+      "src": "/ghost.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/assets/logo-180.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    },
+    {
+      "src": "/assets/logo-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/assets/logo-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/screenshot_home.png",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "The Ghosty Proxy homepage"
+    },
+    {
+      "src": "/assets/screenshot_google.png",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Browsing Google"
+    }
+  ]
+}
